@@ -39,17 +39,17 @@
     "url": "https://csdc-hchs.blogspot.com/",
     "icon": "https://icons.duckduckgo.com/ip3/csdc-hchs.blogspot.com.ico",
     "slug": "csdc-blog",
-    "status": "down",
-    "uptime": "98.55%",
-    "uptimeDay": "78.48%",
-    "uptimeWeek": "96.93%",
-    "uptimeMonth": "79.20%",
-    "uptimeYear": "92.76%",
+    "status": "up",
+    "uptime": "98.54%",
+    "uptimeDay": "65.34%",
+    "uptimeWeek": "95.05%",
+    "uptimeMonth": "78.77%",
+    "uptimeYear": "92.73%",
     "time": 459,
-    "timeDay": 446,
-    "timeWeek": 388,
-    "timeMonth": 392,
-    "timeYear": 440,
+    "timeDay": 426,
+    "timeWeek": 384,
+    "timeMonth": 391,
+    "timeYear": 439,
     "dailyMinutesDown": {
       "2026-08-18": 23,
       "2026-08-19": 91,
@@ -130,7 +130,7 @@
       "2026-12-07": 1195,
       "2026-12-09": 961,
       "2026-12-10": 668,
-      "2026-12-20": 310
+      "2026-12-20": 499
     }
   },
   {
