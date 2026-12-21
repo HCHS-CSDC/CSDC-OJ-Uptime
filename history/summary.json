@@ -13,7 +13,7 @@
     "time": 1416,
     "timeDay": 918,
     "timeWeek": 902,
-    "timeMonth": 1055,
+    "timeMonth": 1060,
     "timeYear": 1273,
     "dailyMinutesDown": {
       "2026-01-07": 106,
@@ -40,16 +40,17 @@
     "slug": "csdc-blog",
     "status": "up",
     "uptime": "98.54%",
-    "uptimeDay": "65.00%",
-    "uptimeWeek": "95.00%",
-    "uptimeMonth": "78.76%",
+    "uptimeDay": "65.34%",
+    "uptimeWeek": "95.05%",
+    "uptimeMonth": "78.77%",
     "uptimeYear": "92.73%",
     "time": 459,
     "timeDay": 393,
     "timeWeek": 386,
-    "timeMonth": 391,
+    "timeMonth": 390,
     "timeYear": 439,
     "dailyMinutesDown": {
+      "2026-08-18": 23,
       "2026-08-19": 91,
       "2026-08-20": 33,
       "2026-08-21": 492,
@@ -128,8 +129,7 @@
       "2026-12-07": 1195,
       "2026-12-09": 961,
       "2026-12-10": 668,
-      "2026-12-20": 499,
-      "2026-12-21": 5
+      "2026-12-20": 499
     }
   },
   {
@@ -146,7 +146,7 @@
     "time": 1579,
     "timeDay": 2139,
     "timeWeek": 1894,
-    "timeMonth": 1860,
+    "timeMonth": 1862,
     "timeYear": 1597,
     "dailyMinutesDown": {
       "2026-01-24": 186,
@@ -167,7 +167,7 @@
     "time": 1415,
     "timeDay": 1517,
     "timeWeek": 1099,
-    "timeMonth": 1613,
+    "timeMonth": 1610,
     "timeYear": 1447,
     "dailyMinutesDown": {
       "2026-03-28": 92,
