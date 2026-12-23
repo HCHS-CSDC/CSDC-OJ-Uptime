@@ -1,7 +1,7 @@
 url: https://csdc-hchs.blogspot.com/
-status: up
-code: 200
+status: down
+code: 429
 responseTime: 366
-lastUpdated: 2026-12-23T04:50:58.261Z
+lastUpdated: 2026-12-23T18:48:42.154Z
 startTime: 2021-12-30T03:52:38.000Z
 generator: Upptime <https://github.com/upptime/upptime>
