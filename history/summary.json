@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/csdc.tw.ico",
     "slug": "csdc-oj",
     "status": "up",
-    "uptime": "94.13%",
+    "uptime": "94.14%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -14,7 +14,7 @@
     "timeDay": 792,
     "timeWeek": 848,
     "timeMonth": 991,
-    "timeYear": 1286,
+    "timeYear": 1289,
     "dailyMinutesDown": {
       "2026-01-07": 106,
       "2026-01-06": 1319,
@@ -38,19 +38,19 @@
     "url": "https://csdc-hchs.blogspot.com/",
     "icon": "https://icons.duckduckgo.com/ip3/csdc-hchs.blogspot.com.ico",
     "slug": "csdc-blog",
-    "status": "up",
-    "uptime": "98.28%",
-    "uptimeDay": "68.47%",
-    "uptimeWeek": "50.06%",
+    "status": "down",
+    "uptime": "98.29%",
+    "uptimeDay": "99.98%",
+    "uptimeWeek": "59.55%",
     "uptimeMonth": "69.29%",
-    "uptimeYear": "91.41%",
+    "uptimeYear": "91.42%",
     "time": 457,
-    "timeDay": 287,
-    "timeWeek": 366,
+    "timeDay": 405,
+    "timeWeek": 375,
     "timeMonth": 387,
     "timeYear": 437,
     "dailyMinutesDown": {
-      "2026-08-21": 95,
+      "2026-08-21": 45,
       "2026-08-22": 83,
       "2026-08-23": 141,
       "2026-08-24": 149,
@@ -136,7 +136,8 @@
       "2026-12-28": 659,
       "2026-12-29": 261,
       "2026-12-30": 1148,
-      "2026-12-31": 454
+      "2026-12-31": 454,
+      "2027-01-02": 0
     }
   },
   {
@@ -153,8 +154,8 @@
     "time": 1583,
     "timeDay": 1345,
     "timeWeek": 1656,
-    "timeMonth": 1794,
-    "timeYear": 1599,
+    "timeMonth": 1800,
+    "timeYear": 1600,
     "dailyMinutesDown": {
       "2026-01-24": 186,
       "2026-03-28": 92
@@ -174,8 +175,8 @@
     "time": 1412,
     "timeDay": 1269,
     "timeWeek": 1276,
-    "timeMonth": 1424,
-    "timeYear": 1440,
+    "timeMonth": 1431,
+    "timeYear": 1441,
     "dailyMinutesDown": {
       "2026-03-28": 92,
       "2026-05-28": 323,
